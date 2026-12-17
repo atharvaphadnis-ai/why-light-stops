@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Arial, sans-serif">
+  <!-- the sun chase, after figures 1-3 of the paper:
+       a man walks clockwise chasing the sun, then drifts south to keep the summer -->
+  <defs>
+    <clipPath id="earthClip"><circle cx="350" cy="240" r="150"/></clipPath>
+  </defs>
+
+  <!-- the sun, up in "the middle of the sky" -->
+  <g>
+    <circle cx="112" cy="86" r="34" fill="#ffb703"/>
+    <g stroke="#f4a300" stroke-width="4" stroke-linecap="round">
+      <line x1="112" y1="38" x2="112" y2="26"/>
+      <line x1="112" y1="134" x2="112" y2="146"/>
+      <line x1="64" y1="86" x2="52" y2="86"/>
+      <line x1="160" y1="86" x2="172" y2="86"/>
+      <line x1="78" y1="52" x2="70" y2="44"/>
+      <line x1="146" y1="52" x2="154" y2="44"/>
+    </g>
+    <path d="M 190 60 Q 240 30 300 34" fill="none" stroke="#c9cbe6" stroke-width="2.5" stroke-dasharray="7 7"/>
+    <polygon points="300,34 288,28 289,40" fill="#9aa0d0"/>
+  </g>
+
+  <!-- the earth -->
+  <circle cx="350" cy="240" r="150" fill="#57b6e3"/>
+  <g clip-path="url(#earthClip)">
+    <g fill="#57c785" opacity="0.95">
+      <path d="M 260 150 Q 300 120 345 150 Q 370 175 340 200 Q 300 215 270 190 Q 245 170 260 150"/>
+      <path d="M 370 250 Q 420 235 455 265 Q 470 290 440 310 Q 400 320 375 295 Q 355 270 370 250"/>
+      <path d="M 300 320 Q 330 300 365 325 Q 380 345 355 360 Q 325 368 305 350 Q 292 335 300 320"/>
+    </g>
+    <!-- slow spin so it feels alive -->
+    <animateTransform attributeName="transform" type="translate"
+      values="-14 0; 14 0; -14 0" dur="18s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="350" cy="240" r="150" fill="none" stroke="#2e8fb8" stroke-width="5"/>
+
+  <!-- the man, walking clockwise with the sun -->
+  <g transform="translate(430 148)">
+    <circle cx="0" cy="-26" r="8" fill="#21242b"/>
+    <line x1="0" y1="-18" x2="0" y2="6" stroke="#21242b" stroke-width="5" stroke-linecap="round"/>
+    <line x1="0" y1="-12" x2="-10" y2="0" stroke="#21242b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="-12" x2="10" y2="-4" stroke="#21242b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="6" x2="-8" y2="20" stroke="#21242b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="6" x2="8" y2="20" stroke="#21242b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="452" y="112" font-size="13" fill="#5d6572">the man, walking clockwise</text>
+
+  <!-- the clockwise chase path along the equator -->
+  <g fill="none" stroke="#e07b39" stroke-width="3.5" stroke-dasharray="9 8" stroke-linecap="round">
+    <path d="M 232 240 Q 350 268 468 240">
+      <animate attributeName="stroke-dashoffset" values="0;-34" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- then he tilts south a tiny bit: 0.5 degrees, chasing summer -->
+  <g fill="none" stroke="#9457d6" stroke-width="3" stroke-dasharray="4 7" stroke-linecap="round">
+    <path d="M 350 168 Q 380 240 420 300 Q 445 336 470 356">
+      <animate attributeName="stroke-dashoffset" values="0;-33" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- the cities from the paper -->
+  <g font-size="12" fill="#5d6572">
+    <circle cx="352" cy="176" r="4.5" fill="#9457d6"/>
+    <text x="364" y="172">Helsinki (Finland)</text>
+    <circle cx="384" cy="232" r="4.5" fill="#9457d6"/>
+    <text x="396" y="228">Tallinn (Estonia)</text>
+    <circle cx="416" cy="288" r="4.5" fill="#9457d6"/>
+    <text x="428" y="284">Bucharest (Romania)</text>
+    <circle cx="470" cy="356" r="4.5" fill="#9457d6"/>
+    <text x="482" y="352">Cape Town (South Africa)</text>
+  </g>
+
+  <text x="30" y="404" font-size="13" fill="#9aa3ad" font-style="italic">
+    chase the sun &#8594; always noon. tilt 0.5&#176; south &#8594; always summer.
+  </text>
+</svg>

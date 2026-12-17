@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- the little mascot photon, used in the nav, hero and cards -->
+  <defs>
+    <radialGradient id="pg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#ffe9a8"/>
+      <stop offset="70%" stop-color="#ffb703"/>
+      <stop offset="100%" stop-color="#f4a300"/>
+    </radialGradient>
+  </defs>
+
+  <!-- speed lines behind it -->
+  <g stroke="#f2c14e" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <line x1="6"  y1="42" x2="30" y2="42">
+      <animate attributeName="x1" values="6;12;6" dur="1.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="2"  y1="60" x2="26" y2="60">
+      <animate attributeName="x1" values="2;9;2" dur="1.3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="8"  y1="78" x2="32" y2="78">
+      <animate attributeName="x1" values="8;14;8" dur="1.9s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- wiggly little ray ticks -->
+  <g stroke="#ffb703" stroke-width="4" stroke-linecap="round">
+    <line x1="88" y1="30" x2="97" y2="21"/>
+    <line x1="97" y1="60" x2="108" y2="60"/>
+    <line x1="88" y1="90" x2="97" y2="99"/>
+    <animateTransform attributeName="transform" type="rotate"
+      values="0 62 60; 4 62 60; 0 62 60; -4 62 60; 0 62 60" dur="3s" repeatCount="indefinite"/>
+  </g>
+
+  <circle cx="62" cy="60" r="26" fill="url(#pg)"/>
+
+  <!-- happy little face -->
+  <g fill="#5a4300">
+    <circle cx="54" cy="55" r="3.4"/>
+    <circle cx="70" cy="55" r="3.4"/>
+  </g>
+  <path d="M52 65 Q62 74 72 65" fill="none" stroke="#5a4300" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

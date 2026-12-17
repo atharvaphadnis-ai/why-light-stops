@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- the universe's speed limit sign -->
+  <!-- post -->
+  <rect x="56" y="72" width="8" height="44" rx="3" fill="#9aa3ad"/>
+
+  <!-- sign face -->
+  <circle cx="60" cy="52" r="44" fill="#ffffff" stroke="#d64545" stroke-width="11"/>
+
+  <text x="60" y="52" text-anchor="middle" font-family="Arial, sans-serif"
+        font-size="42" font-weight="bold" fill="#21242b">c</text>
+  <text x="60" y="72" text-anchor="middle" font-family="Arial, sans-serif"
+        font-size="10.5" fill="#5d6572">MAX</text>
+
+  <!-- a photon trying to squeeze past, forever failing -->
+  <g>
+    <circle cx="14" cy="20" r="6" fill="#ffb703"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; 6 3; 0 0" dur="1.4s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <circle cx="106" cy="104" r="6" fill="#ffb703"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; -6 -3; 0 0" dur="1.7s" repeatCount="indefinite"/>
+  </g>
+</svg>
