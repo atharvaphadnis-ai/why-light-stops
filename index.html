@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Atharva Phadnis">
+  <meta name="description" content="A simple explanation of why time stops at the speed of light. Built with plain HTML, CSS and JavaScript for a school competition.">
+  <title>Time Stops at Light Speed — a simple explanation</title>
+  <link rel="icon" href="img/photon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ top bar ============ -->
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <img src="img/photon.svg" alt="" class="brand-icon">
+        <span>time<b>stop</b>.c</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="open menu">&#9776;</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#question">The question</a>
+        <a href="#time">What is time?</a>
+        <a href="#chase">The sun chase</a>
+        <a href="#bus">The bus</a>
+        <a href="#lab">Speed lab</a>
+        <a href="#mindmap">Mind map</a>
+        <a href="#quiz">Quiz</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ hero ============ -->
+  <header class="hero" id="top">
+    <div class="hero-lights" id="heroLights" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <span class="pill reveal">a physics competition website &middot; pure html / css / js</span>
+      <h1 class="reveal">Why does <span class="hl">light</span> stop<br>at the speed of light?</h1>
+      <p class="hero-sub reveal">
+        Trick question &mdash; light never stops. It always moves at exactly
+        <b>299,792,458 m/s</b> and there is no known speed higher than that in the whole universe.
+        But <em>you</em> can try to catch up with it. And when you get there,
+        something crazy happens: <b>time itself stops.</b>
+      </p>
+      <div class="hero-btns reveal">
+        <a class="btn btn-main" href="#question">Start reading &darr;</a>
+        <a class="btn btn-ghost" href="#mindmap">Skip to mind map</a>
+      </div>
+      <p class="hero-credit reveal">made by <b>Atharva Phadnis</b> &middot; based on a real physics paper</p>
+    </div>
+    <a href="#question" class="scroll-hint" aria-hidden="true">&darr;</a>
+  </header>
+
+  <main>
+
+  <!-- ============ the big question ============ -->
+  <section class="section" id="question">
+    <h2 class="reveal">1. The big question</h2>
+    <p class="lead reveal">
+      People hear &ldquo;the speed of light&rdquo; and picture light as a runner who gets tired and stops.
+      Nope. Light is the opposite of a stopper &mdash; it is the fastest thing that exists, and it never slows down
+      in empty space. So the real question hiding inside the competition topic is:
+    </p>
+    <blockquote class="reveal">
+      &ldquo;What happens to <b>me</b> and to <b>time</b>, if I ever manage to travel at the speed of light?&rdquo;
+    </blockquote>
+    <p class="reveal">
+      Here are three facts you need before the fun part. Keep them in your head, because the whole story
+      hangs on them.
+    </p>
+
+    <div class="card-grid">
+      <div class="card reveal">
+        <img src="img/photon.svg" alt="a cartoon photon" class="card-icon">
+        <h3>299,792,458 m/s</h3>
+        <p>
+          The speed of light in a vacuum, usually written as <b>c</b>. This number is not just measured &mdash;
+          since 1983 we literally <em>define</em> the metre using it. That is how exact it is.
+        </p>
+      </div>
+      <div class="card reveal">
+        <img src="img/stoplight.svg" alt="a speed limit sign for light" class="card-icon">
+        <h3>It is a hard limit</h3>
+        <p>
+          Nothing has ever been observed moving faster than c. Not rockets, not particles, not information.
+          Every time we check, the universe enforces the limit.
+        </p>
+      </div>
+      <div class="card reveal">
+        <img src="img/clock.svg" alt="a clock" class="card-icon">
+        <h3>Speed steals time</h3>
+        <p>
+          Einstein showed that the faster you move, the slower your own clock ticks compared to someone
+          standing still. Push all the way to c&hellip; and your clock stops ticking completely.
+        </p>
+      </div>
+    </div>
+
+    <p class="reveal">
+      I found all of this in a short research paper called <i>&ldquo;A Simple Explanation of Why Time Stops at
+      the Speed of Light&rdquo;</i> by Farzad Haghmoradi-Kermanshahi (Hadronic Journal, 2024). The rest of this
+      page is that paper, retold the way I understood it. There is also a video at the bottom that explains it in
+      under a minute.
+    </p>
+  </section>
+
+  <!-- ============ what is time ============ -->
+  <section class="section section-alt" id="time">
+    <h2 class="reveal">2. First, what even is time?</h2>
+    <p class="lead reveal">
+      The paper starts with a surprisingly simple idea: <b>time is just motion that we count.</b>
+    </p>
+    <p class="reveal">
+      For most of history, nobody owned a clock. People used the sky instead. The sun sits in the middle of the
+      sky &rarr; that is noon. The sun slides to the edge of the sky &rarr; evening, then night. Next morning it
+      climbs back up and we do it all again. Hours, minutes and seconds were invented by slicing up that
+      motion: one full journey of the sun = 24 hours, one hour = 60 minutes, one minute = 60 seconds.
+    </p>
+    <p class="reveal">
+      So every clock you have ever seen is really the same trick: <em>something moves in a repeating way, and we
+      count the repeats.</em> The sun. A pendulum. Electrons humming in a phone chip. Hands going in a circle.
+      The paper's conclusion from this:
+    </p>
+    <blockquote class="reveal">
+      The best definition of time is <b>relative motion between two objects</b>.
+    </blockquote>
+    <p class="reveal">
+      Read that again, because it is the key to the whole mystery. If everything somehow became perfectly still
+      compared to you &mdash; no sun moving, no hands moving, no atoms wiggling &mdash; then nothing could be
+      counted, and time would have no way to pass. That sounds like a silly daydream. But the next story shows it
+      is actually possible to <em>make it happen</em> by moving very, very fast.
+    </p>
+  </section>
+
+  <!-- ============ the sun chase ============ -->
+  <section class="section" id="chase">
+    <h2 class="reveal">3. The man who tried to stop time</h2>
+    <p class="lead reveal">
+      The paper tells a story. Imagine a man standing in the northern hemisphere. It is summer, and right now the
+      sun is exactly in the middle of the sky. His watch says 12:00.
+    </p>
+
+    <figure class="fig reveal">
+      <img src="img/earth-chase.svg" alt="Drawing of the earth with the sun and a man walking clockwise, chasing the sun">
+      <figcaption>the man walks along the earth chasing the sun's shadow, exactly like paper Fig. 1&ndash;3</figcaption>
+    </figure>
+
+    <div class="steps">
+      <div class="step reveal">
+        <span class="step-num">step 1</span>
+        <h3>He chases the sun</h3>
+        <p>
+          He starts walking <b>clockwise</b> around the earth, at exactly the same speed and direction as the sun
+          seems to move. One hour later his watch says 1 pm &mdash; but when he looks up, the sun is <em>still</em>
+          exactly in the middle of the sky. So he sets his watch back one hour. And again. And again.
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">step 2</span>
+        <h3>It is always noon</h3>
+        <p>
+          He keeps this up for months. For him the sky never changes: the sun is stuck in the middle. Morning, evening
+          and night &mdash; the things normal people use to feel time &mdash; simply stop existing for him. He is
+          delighted: <i>&ldquo;I have stopped time!&rdquo;</i>
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">step 3</span>
+        <h3>But wait &mdash; the seasons</h3>
+        <p>
+          After a few months he notices summer turning to autumn. Not fair! So he tilts his path south by less than
+          half a degree (0.5&deg;). Now his route drifts through <b>Helsinki (Finland)</b>, then <b>Tallinn
+          (Estonia)</b>, then <b>Bucharest (Romania)</b>, and finally reaches <b>Cape Town (South Africa)</b> after
+          six months. He chases summer around the planet, always noon, always warm.
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">step 4</span>
+        <h3>Then he looks in the mirror</h3>
+        <p>
+          A few years later something bothers him. His hair is turning white. His body is getting old.
+          If time has really stopped&hellip; <b>why is he still growing old?</b>
+        </p>
+      </div>
+    </div>
+
+    <p class="reveal">
+      His body is made of cells, cells are made of molecules, molecules are made of atoms &mdash; and inside every
+      atom, electrons never stop spinning around the nucleus. Chasing the sun only stopped the <em>big</em> motion
+      (the sun's journey across his sky). The tiny motions inside his body never paused. So he did not stop time
+      at all &mdash; he just stopped it <em>relative to one moving thing</em>.
+    </p>
+    <p class="reveal">
+      Then he has the thought that fixes everything: <b>maybe I picked the wrong thing to chase.</b> What is the
+      fastest moving thing there is, the one motion that no one can ever catch? Light. Exactly 299,792,458 m/s
+      in a vacuum. If he could chase <em>that</em> instead of the sun&hellip;
+    </p>
+  </section>
+
+  <!-- ============ the bus ============ -->
+  <section class="section section-alt" id="bus">
+    <h2 class="reveal">4. The universe is a bus</h2>
+    <p class="lead reveal">
+      Here is the paper's ending, and honestly it is my favourite part. It uses one ordinary thing: a bus.
+    </p>
+
+    <figure class="fig fig-narrow reveal">
+      <img src="img/bus.svg" alt="Drawing of a bus moving fast, with a man watching from the roadside and a man sitting inside">
+      <figcaption>outside the bus: time passes. inside the bus: nothing moves past you &mdash; no motion to count.</figcaption>
+    </figure>
+
+    <p class="reveal">
+      Picture a bus driving past you at 100 km/h. You stand on the ground. The bus comes, passes, gets further and
+      further away. Because there is <b>motion between you and the bus</b>, something is happening &mdash; you can
+      count it, film it, measure it. Time passes.
+    </p>
+    <p class="reveal">
+      Now imagine your friend is <em>sitting inside</em> that bus. For them, the bus is not moving away at all.
+      The distance between them and the bus is zero, forever. No motion to measure, nothing to count. According to
+      our definition of time, for the person riding inside, <b>no passage of time</b> happens relative to the bus.
+    </p>
+    <p class="reveal">
+      The paper's big idea: the universe itself is like that bus. It moves at the speed of light, in all directions,
+      relative to some unknown origin. That is the fastest &ldquo;vehicle&rdquo; there is. So:
+    </p>
+    <blockquote class="reveal">
+      If a person travels at the speed of light in any direction, their relative velocity against the universe
+      becomes <b>zero</b>. They are riding the bus. Nothing moves past them. Time stops &mdash; in the full sense
+      of the word.
+    </blockquote>
+    <p class="reveal">
+      That is the answer to the competition question. Light does not stop at the speed of light. <em>You</em> stop
+      &mdash; relative to the universe &mdash; and that is exactly the moment your time runs out of motion to count.
+      Catch up with light, and you catch up with stillness.
+    </p>
+  </section>
+
+  <!-- ============ formula + lab ============ -->
+  <section class="section" id="lab">
+    <h2 class="reveal">5. One small formula, zero hand-waving</h2>
+    <p class="lead reveal">
+      The story above is not just a cute metaphor. Einstein's special relativity says the same thing with math,
+      and the paper uses it to make the point exact.
+    </p>
+
+    <div class="formula-box reveal">
+      <p class="formula">&Delta;t = &Delta;t&prime; &middot; <span class="sqrt">&radic;<span class="sqrt-body">1 &minus; v<sup>2</sup>/c<sup>2</sup></span></span></p>
+      <p class="formula-notes">
+        &Delta;t&prime; = time measured by a still person &middot; &Delta;t = time felt by the person moving at speed v
+        &middot; c = speed of light
+      </p>
+    </div>
+
+    <p class="reveal">
+      Do not panic, the formula is friendlier than it looks. The part under the square root is just a
+      <b>shrink factor</b>: it decides how much your clock slows down. At everyday speeds the shrink factor is
+      basically 1 (basically nothing happens &mdash; your clock and mine agree). But the closer v gets to c,
+      the smaller the factor gets&hellip; and if v = c exactly, the factor is <b>zero</b>:
+    </p>
+    <blockquote class="reveal">
+      &Delta;t = &Delta;t&prime; &middot; 0 = <b>0</b> &mdash; zero elapsed time. Exactly what the bus story promised.
+    </blockquote>
+
+    <div class="lab reveal">
+      <h3>Try it yourself: the photon race</h3>
+      <p class="lab-hint">
+        Drag the slider to give the rocket energy, then hit launch. The yellow dot is a photon. Watch who wins,
+        and watch the clock readouts.
+      </p>
+      <div class="lab-track" id="labTrack">
+        <div class="lab-lane">
+          <span class="lab-runner lab-photon" id="labPhoton">&#9728;</span>
+          <span class="lab-runner lab-rocket" id="labRocket">&#128640;</span>
+          <div class="lab-finish"></div>
+        </div>
+      </div>
+      <div class="lab-controls">
+        <label for="labSpeed">Rocket speed: <b id="labSpeedLabel">50%</b> of light speed</label>
+        <input type="range" id="labSpeed" min="10" max="99.9" step="0.1" value="50">
+        <button class="btn btn-main" id="labLaunch">Launch!</button>
+        <button class="btn btn-ghost" id="labReset">Reset</button>
+      </div>
+      <div class="lab-readout">
+        <div><span class="readout-num" id="labSlow">0.87</span>&times; <span class="readout-cap">your clock rate<br>(1 = normal time)</span></div>
+        <div><span class="readout-num" id="labDays">47</span> <span class="readout-cap">days you feel while<br>1 year passes on earth</span></div>
+        <div><span class="readout-num" id="labRace">photon wins</span><span class="readout-cap">race result<br>(spoiler: always)</span></div>
+      </div>
+      <p class="lab-note" id="labNote">
+        Fun fact: at 99.9% of light speed, one year on earth feels like only about 17 days to you.
+        But there is no slider value that lets the rocket pass the photon &mdash; the universe simply adds the
+        extra energy as &ldquo;harder-to-push&rdquo; instead of extra speed.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ mind map ============ -->
+  <section class="section section-alt" id="mindmap">
+    <h2 class="reveal">6. The whole idea as a mind map</h2>
+    <p class="lead reveal">
+      If you only remember one thing from this page, make it this map. Click a branch to fold or unfold it.
+    </p>
+    <div class="mindmap reveal" id="mindmapRoot" aria-label="interactive mind map"></div>
+    <p class="mm-tip reveal">
+      tip: the little numbers in grey show which section of this page explains that branch.
+    </p>
+  </section>
+
+  <!-- ============ video ============ -->
+  <section class="section" id="video">
+    <h2 class="reveal">7. Watch it in 60 seconds</h2>
+    <p class="lead reveal">
+      This is the short video that started the whole rabbit hole for me. If reading is not your thing today,
+      just watch this.
+    </p>
+    <div class="video-frame reveal">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/c9Xebfdv7tQ"
+        title="Time Stops at Light Speed — YouTube Short"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p class="video-note reveal">
+      (needs internet to load &mdash; the rest of this page works fully offline)
+    </p>
+  </section>
+
+  <!-- ============ quiz ============ -->
+  <section class="section section-alt" id="quiz">
+    <h2 class="reveal">8. Prove you understood it</h2>
+    <p class="lead reveal">
+      Five quick questions. No grades, no login, no tricks &mdash; just you and the speed limit of the universe.
+    </p>
+    <div class="quiz" id="quizRoot"></div>
+    <div class="quiz-result" id="quizResult" hidden>
+      <p class="quiz-score">Score: <b id="quizScore">0</b> / 5</p>
+      <p id="quizVerdict"></p>
+      <button class="btn btn-ghost" id="quizRetry">Try again</button>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============ footer ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col footer-about">
+        <img src="img/photon.svg" alt="" class="brand-icon">
+        <p>
+          <b>time<b>stop</b>.c</b> &mdash; a one-page explanation of why time stops at the speed of light,
+          written in simple English, with zero frameworks and zero build tools. Just html, css and javascript,
+          the way I like it.
+        </p>
+        <p class="signature">hand-coded by <b>Atharva Phadnis</b> &#183; for a physics competition</p>
+      </div>
+      <div class="footer-col">
+        <h4>sources</h4>
+        <ul>
+          <li>F. Haghmoradi-Kermanshahi, <i>A Simple Explanation of Why Time Stops at the Speed of Light</i>, Hadronic Journal <b>47</b>, 473&ndash;477 (2024). DOI 10.29083/HJ.47.04.2024/SC473</li>
+          <li>Halliday, Resnick &amp; Walker, <i>Fundamentals of Physics</i>, 10th ed., Vol. 2, p. 1122 (for the time dilation formula)</li>
+          <li>Video: <a href="https://www.youtube.com/shorts/c9Xebfdv7tQ" target="_blank" rel="noopener">&ldquo;Time Stops at Light Speed&rdquo; (YouTube Short)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>on this page</h4>
+        <ul>
+          <li><a href="#question">The big question</a></li>
+          <li><a href="#time">What is time?</a></li>
+          <li><a href="#chase">The sun chase</a></li>
+          <li><a href="#bus">The universe is a bus</a></li>
+          <li><a href="#lab">Speed lab</a></li>
+          <li><a href="#mindmap">Mind map</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; <span id="year"></span> Atharva Phadnis &middot; light never stops moving, and neither should you</p>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="back to top">&uarr;</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/mindmap.js"></script>
+  <script src="js/lab.js"></script>
+</body>
+</html>
